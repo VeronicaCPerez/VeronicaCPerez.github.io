@@ -36,3 +36,19 @@
 "stamm":
   - firstname: ["Everett", "E."]
     url: https://everettstamm1.github.io
+
+"hassan":
+  - firstname: ["Tarek", "T.", "T. A.", "Tarek A."]
+    url: https://www.tarekhassan.net
+
+"kalyani":
+  - firstname: ["Aakash", "A."]
+    url: https://www.aakashkalyani.com
+
+"lopez del valle":
+  - firstname: ["Juan Cruz", "J.C.", "J. C."]
+    url: https://jczldv.github.io
+
+"tahbaz-salehi":
+  - firstname: ["Alireza", "A."]
+    url: https://sites.northwestern.edu/alirezat/
